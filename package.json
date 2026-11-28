@@ -1,6 +1,6 @@
 {
   "name": "base64-crlf-line-wrapper",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "type": "module",
   "main": "src/index.js",
   "exports": "./src/index.js",
